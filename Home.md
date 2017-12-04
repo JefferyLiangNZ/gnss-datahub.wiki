@@ -13,3 +13,7 @@ Welcome to the gnss-datahub wiki!
 [Dev Wiki](https://github.com/GeoscienceAustralia/egeodesy/wiki)
 
 [GeodesyML XSD Schema](http://sopac.ucsd.edu/ns/geodesy/doc/igsSiteLog/monumentInfo/2004/)
+
+## Others
+
+[Multiple SSH Account on Github](https://gist.github.com/jexchan/2351996)
