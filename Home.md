@@ -1,5 +1,7 @@
 Welcome to the gnss-datahub wiki!
 
+[Site log manager](https://github.com/GeoscienceAustralia/GNSS-Site-Manager)
+
 [GeodesyML XML Annotations](https://geoscienceaustralia.github.io/GeodesyML-Github-Pages/)
 
 [GeodesyML project](https://github.com/GeoscienceAustralia/GeodesyML)
